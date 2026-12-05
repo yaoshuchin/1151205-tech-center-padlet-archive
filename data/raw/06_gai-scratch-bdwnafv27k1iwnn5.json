@@ -1,0 +1,1979 @@
+{
+  "source_url": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5",
+  "starting_state": {
+    "tenant": {
+      "id": 1,
+      "name": "Padlet",
+      "blocked_content_providers": [],
+      "type": "native",
+      "is_lti_ready": false,
+      "assets": {},
+      "domain_name": "padlet.com"
+    },
+    "user": {
+      "id": 6806992717,
+      "name": "",
+      "short_name": "Anonymous",
+      "username": null,
+      "identities": {},
+      "avatar": "https://padlet.net/identicons/6806992717.png",
+      "lang": null,
+      "status": null,
+      "role": null,
+      "email": null,
+      "is_teacher": null,
+      "bio": "",
+      "tenant_id": 1,
+      "created_at": "2026-12-05T14:24:11.068Z",
+      "updated_at": "2026-12-05T14:24:11.068Z",
+      "registered_at": null,
+      "paying_for_self_only": false,
+      "period": null,
+      "membership_tier": "neon",
+      "just_registered": false,
+      "is_emailless_library_user": false,
+      "hashid": "user_MmoaJ8znLnvzbX7p",
+      "paying": false,
+      "quota": {
+        "walls_used": 0,
+        "walls_limit": 0,
+        "can_make": false,
+        "advertized_max_upload_megabytes": 20.0,
+        "advertized_walls_limit": 3,
+        "max_upload_megabytes": 30.0
+      },
+      "tenant_type": "native",
+      "is_beta_feature_preview_enabled": false,
+      "is_keyboard_shortcuts_enabled": true,
+      "is_app_messages_auto_dismissed": true,
+      "high_contrast_mode_preference": "system",
+      "reduced_motion_preference": "system",
+      "days_before_freeze": -1,
+      "is_over_quota_due_to_sandboxes": false,
+      "is_verified": false,
+      "visible": true,
+      "account_type": null,
+      "is_archive_enabled": false,
+      "trial_duration_days": 60,
+      "eligible_for_self_serve_trial": false,
+      "dir": "ltr",
+      "locale_foreign": true,
+      "can_use_sandbox": true,
+      "can_use_arcade": true,
+      "can_use_learn": true,
+      "can_use_ai_art": true,
+      "is_gar_student": false
+    },
+    "wall": {
+      "id": 218905438,
+      "name": "bdwnafv27k1iwnn5",
+      "address": "kanner/gai-scratch-bdwnafv27k1iwnn5",
+      "canonical_address": "kanner/gai-scratch-bdwnafv27k1iwnn5",
+      "namespace": "kanner",
+      "title": "GAI應用在Scratch教學",
+      "description": "多模態GAI應用教學示例（科技領域南區工作坊）1131031",
+      "hashid": "board_oV96vR2V07BNvdQm",
+      "background": {
+        "url": "https://padlet.net/wallpapers/v0/37bddef6cc00fff3e65a5a1628ec4030/231bfb8a/Sky.jpg",
+        "width": 2731,
+        "height": 1536,
+        "primary_color": [
+          0,
+          123,
+          192
+        ],
+        "primary_color_as_rgb": "rgb(0,123,192)",
+        "accent_color": [
+          240,
+          232,
+          44
+        ],
+        "accent_color_as_rgb": "rgb(240,232,44)",
+        "primary_text_color": "white",
+        "accent_text_color": "black",
+        "dominant_color": [
+          34,
+          142,
+          193
+        ],
+        "fill": "cover",
+        "effects": [],
+        "is_full_page": true,
+        "luminance_name": "dark",
+        "is_custom": false,
+        "type": "picture",
+        "effect": "",
+        "dominant_color_as_rgb": "rgb(34,142,193)"
+      },
+      "thumbnail": {
+        "url": "https://padlet-artifacts.storage.googleapis.com/dbaa87359cb383a2b653a966c06f41c4ce6e45f7/8a2f8e6d03736b17bc8e5603171810a5-h-4be7af89f51dc253dc296390d6246316.jpg",
+        "width": 2731,
+        "height": 1536,
+        "dominant_color": [
+          34,
+          142,
+          193
+        ],
+        "dominant_color_as_rgb": "rgb(34,142,193)"
+      },
+      "portrait": "",
+      "headline": "GAI應用在Scratch教學",
+      "viz": "shelf",
+      "notify": false,
+      "public_key": "bdwnafv27k1iwnn5",
+      "domain_name": null,
+      "created_at": "2024-10-31T05:45:20.179Z",
+      "updated_at": "2025-04-24T05:11:52.011Z",
+      "tenant_id": 1,
+      "links": {
+        "show": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5",
+        "app": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5",
+        "doodle": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5",
+        "permanent": "https://padlet.com/padlets/bdwnafv27k1iwnn5",
+        "embed": "https://padlet.com/embed/bdwnafv27k1iwnn5",
+        "preview_embed": "https://padlet.com/padlets/bdwnafv27k1iwnn5/embeds/preview_embed",
+        "snap": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/screenshot.png",
+        "peek": "https://assets.padletcdn.com/static/padlets/bdwnafv27k1iwnn5/exports/peek/1745471512/eklDQ3h3b0FjSFZpYkdsalgydGxlYkJpWkhkdVlXWjJNamRyTVdsM2JtNDF4d2NBZG1WeWMybHZicW94TnpRMU5EY3hOVEV5LS0xMTRlYzdkZWI4Njc2MWRlNmEzMWFhZDM4OTY2ZGU0ZmI2N2IxZGQy",
+        "print": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/print.html",
+        "spreadsheet": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/1745471512/spreadsheet.xlsx",
+        "list": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/1745471512/list.csv",
+        "markdown": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/markdown.md",
+        "screenshot": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/screenshot.png",
+        "document": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/document.pdf",
+        "deeplink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5",
+        "qr_code": "https://assets.padletcdn.com/padlets/bdwnafv27k1iwnn5/qr_code.png",
+        "qr_code_pdf": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/qr-code",
+        "slideshow_qr_code": "https://assets.padletcdn.com/padlets/bdwnafv27k1iwnn5/slideshow_qr_code.png",
+        "field_trip_qr_code": "https://assets.padletcdn.com/padlets/bdwnafv27k1iwnn5/field_trip_qr_code.png",
+        "field_trip_qr_code_pdf": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/qr-code?source=field_trip",
+        "slideshow_document": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/slideshow-document.pdf",
+        "bot_viewable": "https://padlet.com/padlets/bdwnafv27k1iwnn5/shares/classroom"
+      },
+      "theme_id": 11,
+      "font_id": 1,
+      "color_scheme": "light",
+      "show_author": true,
+      "is_remakeable": false,
+      "new_wish_loc": "bottom",
+      "attribution_settings": [
+        "comments",
+        "posts"
+      ],
+      "reaction_data": {
+        "type": "emoji",
+        "emoji_preset": "heart",
+        "allowed_emojis": [
+          "2764"
+        ]
+      },
+      "filter_profanity": false,
+      "require_approval": false,
+      "cover_wish_id": null,
+      "is_premium": true,
+      "is_archived": false,
+      "is_trashed": false,
+      "upload_limit": 629145600,
+      "advertized_upload_limit": 524288000,
+      "video_length_limit": 900,
+      "audio_length_limit": 1800,
+      "is_title_bar_transparent": true,
+      "is_template": false,
+      "whiteboard_frame_limit": 100,
+      "builder": {
+        "avatar": "https://lh4.googleusercontent.com/-PRG-RQio4oo/AAAAAAAAAAI/AAAAAAAAAAA/ACHi3rdRoMXvWB_WF4SrBRq9YwsI4HL0_g/s96-c/photo.jpg",
+        "username": "kanner",
+        "name": "林紀達",
+        "id": 425885633,
+        "short_name": "林紀達",
+        "role": null,
+        "display_name": "林紀達",
+        "registered": true,
+        "paying": true,
+        "days_before_freeze": -1
+      },
+      "library_id": null,
+      "wish_arrangement": {
+        "default_section_id": 259866245,
+        "group_by": "section",
+        "sort_by": "manual_new_posts_last",
+        "is_sectionable": true,
+        "version": 1
+      },
+      "content_moderation": "none",
+      "content_protection": "none",
+      "post_size": "standard",
+      "show_onboarding_panel": false,
+      "frozen": false,
+      "breakout_links_visited": false,
+      "breakout_rooms_enabled": false,
+      "reactions_migrated": true,
+      "is_commentable": true,
+      "is_reactable": true,
+      "hide_activity_panel": false,
+      "freeze_banner_information": null,
+      "privacy_policy": {
+        "id": 218516841,
+        "wall_id": 218905438,
+        "owner_id": 425885633,
+        "tenant_access": 0,
+        "library_access": 0,
+        "users": {},
+        "password_protected": false,
+        "is_moderated": false,
+        "is_listed": false,
+        "public": 2,
+        "public_access": 2,
+        "tenant_id": 1
+      }
+    },
+    "isWallTransferable": false,
+    "library": {},
+    "onboardingFlow": {
+      "showOnboardingPanel": false,
+      "wallCreatedFromType": null,
+      "galleryTemplateData": null,
+      "guidedTemplateData": null,
+      "onboardingDemoCurrentStep": null,
+      "blankTemplateData": null,
+      "simulatedAttributionMapping": null,
+      "isTeacher": false
+    },
+    "isUsedInEducationalContext": false,
+    "hideRoleBadges": false,
+    "xFilterProfanitySetting": false,
+    "brahmsToken": "eyJhbGciOiJIUzI1NiJ9.eyJ3YWxsX2lkIjoyMTg5MDU0MzgsImRldmljZV9pZCI6ImFmMzUwNWNiNjE4MWZiNjI3ZjhhNGRmMmQ5NGMyNmI0IiwidXNlcl9pZCI6NjgwNjk5MjcxNywidXNlcl9oYXNoaWQiOiJ1c2VyX01tb2FKOHpuTG52emJYN3AiLCJhdWQiOiJwYWRsZXQuY29tIiwiaXNfYW5vbnltb3VzIjp0cnVlLCJzaG91bGRfcmVjb3JkX2xhc3RfcHJlc2VudF90aW1lc3RhbXAiOmZhbHNlLCJpc3MiOiJodHRwczovL3BhZGxldC5jb20iLCJleHAiOjE3OTY0ODE1NTJ9.7WRcQQgfheMTYyHwX4OzJ8XCcFcGoyj3I7FnmRV5-Bw",
+    "realtimeUrl": "wss://padlet.com/_/realtime",
+    "environment": "production",
+    "isSubscriptionPaused": false,
+    "canIComment": true,
+    "canIReact": true,
+    "canIWrite": true,
+    "canIModerate": false,
+    "canIAccessContentDirectly": true,
+    "canIAdminister": false,
+    "wallPrivacyOptions": null,
+    "viewAsPreviewPersonas": null,
+    "viewAsPersona": null,
+    "sandboxModeratedAsStudent": null,
+    "surfacePinsight": {
+      "xCanGenerate": false,
+      "xAvailable": false,
+      "xUnseen": false
+    },
+    "canIEdit": false,
+    "canIMakeWalls": false,
+    "canIRemake": false,
+    "canITrash": false,
+    "amIOwner": false,
+    "amILibraryOwner": false,
+    "amICollaborator": false,
+    "canUseLibraryAsMember": false,
+    "canUseLibraryAsTeacher": false,
+    "canAskAi": false,
+    "canMakeWallInTenant": false,
+    "previouslyViewedLanguage": null,
+    "constants": {
+      "allFonts": [
+        {
+          "id": 1,
+          "name": "alps",
+          "full_name": "Alps"
+        },
+        {
+          "id": 2,
+          "name": "thames",
+          "full_name": "Thames"
+        },
+        {
+          "id": 3,
+          "name": "niagara",
+          "full_name": "Niagara"
+        },
+        {
+          "id": 4,
+          "name": "fuji",
+          "full_name": "Fuji"
+        },
+        {
+          "id": 5,
+          "name": "shantell",
+          "full_name": "Shantell Sans"
+        },
+        {
+          "id": 6,
+          "name": "courier",
+          "full_name": "Courier Prime"
+        }
+      ],
+      "allLayouts": [
+        {
+          "name": "電子牆",
+          "value": "grid",
+          "htmlDescription": "在磚狀的版面配置中打包內容。"
+        },
+        {
+          "name": "清單",
+          "value": "stream",
+          "htmlDescription": "在易於閱讀由上到下的摘要中簡化內容。"
+        },
+        {
+          "name": "行系列",
+          "value": "timeline_v2",
+          "htmlDescription": "以乾淨的水平版面展示內容。"
+        },
+        {
+          "name": "故事看板",
+          "value": "matrix",
+          "htmlDescription": "將內容編排成一列方塊。"
+        },
+        {
+          "name": "欄位",
+          "value": "shelf",
+          "htmlDescription": "將內容堆疊至垂直欄位。"
+        },
+        {
+          "name": "表格",
+          "value": "table",
+          "htmlDescription": "媒體豐富的試算表。"
+        },
+        {
+          "name": "自由格式",
+          "value": "free",
+          "htmlDescription": "隨心所欲散佈、分組及連接內容。"
+        },
+        {
+          "name": "地圖",
+          "value": "map",
+          "htmlDescription": "將內容新增到地圖上的點。"
+        },
+        {
+          "name": "時間表",
+          "value": "timeline",
+          "htmlDescription": "在一條線上安排內容以突顯時間順序。"
+        },
+        {
+          "name": "沙盒",
+          "value": "whiteboard",
+          "htmlDescription": "即時與他人一起繪畫、創作和遊戲"
+        },
+        {
+          "name": "欄位",
+          "value": "columns",
+          "htmlDescription": "將內容堆疊至垂直欄位。"
+        }
+      ],
+      "sectionableLayouts": [
+        "shelf",
+        "stream",
+        "matrix",
+        "map",
+        "grid",
+        "timeline_v2",
+        "timeline",
+        "table",
+        "columns"
+      ],
+      "newPostLocationConfigurableLayouts": [
+        "shelf",
+        "stream",
+        "matrix",
+        "map",
+        "grid",
+        "timeline_v2",
+        "timeline",
+        "table",
+        "columns"
+      ],
+      "allowedToConvertLayoutsMap": {
+        "grid": [
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "stream": [
+          "grid",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "timeline_v2": [
+          "grid",
+          "stream",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "matrix": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "shelf",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "shelf": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "table": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "free",
+          "map",
+          "columns"
+        ],
+        "free": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "map",
+          "columns"
+        ],
+        "map": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "columns"
+        ],
+        "timeline": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "map",
+          "columns"
+        ],
+        "whiteboard": [],
+        "columns": [
+          "grid",
+          "stream",
+          "timeline_v2",
+          "matrix",
+          "shelf",
+          "table",
+          "free",
+          "map"
+        ]
+      },
+      "allLayoutsByGroup": {
+        "simple": [
+          {
+            "name": "自由格式",
+            "value": "free",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/free_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/free_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/free_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "行系列",
+            "value": "timeline_v2",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "時間表",
+            "value": "timeline",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "故事看板",
+            "value": "matrix",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "清單",
+            "value": "stream",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "電子牆",
+            "value": "grid",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_shortcut_thumbnail.png",
+              "original_width": 2261,
+              "original_height": 637
+            },
+            "group_by": null
+          },
+          {
+            "name": "地圖",
+            "value": "map",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/map_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/map_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/map_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "表格",
+            "value": "table",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/table_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/table_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/table_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "欄位",
+            "value": "columns",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/columns_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/columns_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/columns_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          },
+          {
+            "name": "欄位",
+            "value": "shelf",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/shelf_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/shelf_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/shelf_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": null
+          }
+        ],
+        "advanced": [
+          {
+            "name": "具有區段的行",
+            "value": "timeline_v2",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_v2_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段的時間表",
+            "value": "timeline",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/timeline_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段的故事看板",
+            "value": "matrix",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/matrix_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段的清單",
+            "value": "stream",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/stream_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段（欄位）的電子牆",
+            "value": "grid",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": {
+              "path": "https://padlet.net/wall_layouts/v3/grid_with_sections_shortcut_thumbnail.png",
+              "original_width": 2261,
+              "original_height": 637
+            },
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段的地圖",
+            "value": "map",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/map_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/map_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/map_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          },
+          {
+            "name": "具有區段的表格",
+            "value": "table",
+            "icon": {
+              "path": "https://padlet.net/wall_layouts/v3/table_with_sections_icon.png",
+              "original_width": 48,
+              "original_height": 48
+            },
+            "preview": {
+              "path": "https://padlet.net/wall_layouts/v3/table_with_sections_preview.png",
+              "original_width": 1512,
+              "original_height": 982
+            },
+            "preview_mobile": {
+              "path": "https://padlet.net/wall_layouts/v3/table_with_sections_preview_mobile.png",
+              "original_width": 625.5,
+              "original_height": 832
+            },
+            "thumbnail": null,
+            "group_by": "section"
+          }
+        ]
+      },
+      "iosAppUrl": "https://padlet.com/ios-app",
+      "androidAppUrl": "https://padlet.com/android-app",
+      "itunesBadgeUrl": "https://padlet.net/app-stores/itunes/logos/app_store_en.svg",
+      "playStoreBadgeUrl": "https://v1.padlet.pics/1/image?t=c_limit,dpr_1,e_trim&url=https%3A%2F%2Fpadlet.net%2Fapp-stores%2Fgoogle_play%2Flogos%2Fapp_store_en.png",
+      "surfaceExportsScreenshotStatusPath": "https://padlet.com/_/exports/screenshot_status?public_key=bdwnafv27k1iwnn5",
+      "surfaceExportsZipAttachmentsStatusPath": "https://padlet.com/padlets/bdwnafv27k1iwnn5/exports/zip-attachments-status",
+      "surfaceExportsDocumentStatusPath": "https://padlet.com/kanner/bdwnafv27k1iwnn5/exports/document-status",
+      "embedCodeUrlTemplate": "<div class=\"padlet-embed\" style=\"border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:100%;background:#F4F4F4\"><p style=\"padding:0;margin:0\"><iframe src=\"{embedUrl}\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write\" style=\"width:100%;height:608px;display:block;padding:0;margin:0\"></iframe></p></div>",
+      "slideshowEmbedCodeUrlTemplate": "<div class=\"padlet-slideshow-embed\" style=\"{embedStyle}\"><p style=\"padding:0;margin:0;width:100%;height:100%\"><iframe src=\"{embedUrl}\" frameborder=\"0\" allow=\"clipboard-write\" style=\"width:100%;height:100%;display:block;padding:0;margin:0\"></iframe></p></div>",
+      "previewEmbedCodeUrlTemplate": "<div class=\"padlet-embed\" style=\"border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;width:480px;height:352px;max-width:100%\"><iframe src=\"{previewEmbedUrl}\" style=\"width:100%;height:100%;display:block;padding:0;margin:0\" frameborder=\"0\"></iframe></div>",
+      "whiteboardEmbedCodeUrlTemplate": "<div class=\"padlet-embed\" style=\"{embedStyle} border:1px solid rgba(0,0,0,0.1);border-radius:2px;box-sizing:border-box;overflow:hidden;position:relative;max-width:100%;\"><p style=\"padding:0;margin:0;width:100%;height:100%\"><iframe src=\"{embedUrl}\" frameborder=\"0\" allow=\"camera;microphone;geolocation;display-capture;clipboard-write;clipboard-read\" style=\"width:100%;height:100%;display:block;padding:0;margin:0\" allowfullscreen webkitallowfullscreen mozallowfullscreen></iframe></p></div>",
+      "mobileAppTransferPostUrlTemplate": "https://_host_/mobile-app/transfer-post/_wallPublicKey_/post/_wishId_",
+      "mobileAppCopyPostUrlTemplate": "https://_host_/mobile-app/copy-post/_wallPublicKey_/post/_wishId_",
+      "wishFrameUrlTemplate": "https://_host_/padlets/_wallPublicKey_/frames/post_v2/_wishId_",
+      "googleApiKeyForMap": "AIzaSyAJJodqTI-1FaAQIdNyOVYKAnQ9FKvxbdo",
+      "mapProvider": "google",
+      "amazonPlacesUrl": null,
+      "amazonLocationApiKeyForSearch": null,
+      "googleApiKeyForDrive": "AIzaSyBhdWCz22j9manwklRclE8H-ioKs8AibJg",
+      "googleAppId": "892091831180",
+      "cameraKitApiToken": "eyJhbGciOiJIUzI1NiIsImtpZCI6IkNhbnZhc1MyU0hNQUNQcm9kIiwidHlwIjoiSldUIn0.eyJhdWQiOiJjYW52YXMtY2FudmFzYXBpIiwiaXNzIjoiY2FudmFzLXMyc3Rva2VuIiwibmJmIjoxNzE4MDU4MjA3LCJzdWIiOiJmYzRmNmNlNS0yNDkzLTRhOTYtOGNjNi0zMWUwYTk0MTEzYTh-UFJPRFVDVElPTn5jZmU0ODI2NS02MGU5LTRiM2MtYmViYi0wZDYzMjYxNDhkOWYifQ.NUwV9QgJMuV09R8RRPvTBSdQcBcGkJctriG68FWmLks",
+      "presenceCallIntervalInSeconds": 40,
+      "currentCountryCode": "TW",
+      "currentCountry": "Taiwan, Province of China"
+    },
+    "padletLiveActivity": null,
+    "isSkoletubeUser": false,
+    "currentUserDataRegion": "us",
+    "wallDataRegion": "us",
+    "loginAndRedirectToWallUrl": null,
+    "loginAndRedirectToBuilderProfileUrl": null,
+    "loginAndRedirectUrlExpireDuration": 900000,
+    "upgradeModalSingleStepExperimentVariant": "control",
+    "selfServeFreeTrialExperimentVariant": "control",
+    "postHeights": {},
+    "billingMaintenanceMode": {
+      "enabled": false,
+      "startDate": 1785392210
+    },
+    "isPresentationView": null,
+    "isSlideshow": false,
+    "isFieldTrip": false,
+    "isGeneratingPDF": false,
+    "breakoutSectionId": null,
+    "sectionBreakoutIdentifier": null,
+    "breakoutLink": null,
+    "isSubmissionRequest": false,
+    "isFirstView": false,
+    "isReadOnly": false,
+    "isSimplifiedView": false,
+    "isScreenshotMode": false,
+    "xLogoInScreenshotMode": true,
+    "xAuthorInScreenshotMode": true,
+    "xReactionsInScreenshotMode": true,
+    "xCommentsInScreenshotMode": true,
+    "isEmbedded": false,
+    "xEmbedHeaderInApp": false,
+    "isLtiEmbedded": false,
+    "isGoogleClassroomEmbedded": false,
+    "googleClassroomAuthorIdFilter": null,
+    "isMicrosoftTeamsEmbedded": false,
+    "isWhiteboardEmbedPlayMode": false,
+    "defaultPdfPageSize": "a4",
+    "arvoConfig": {
+      "cdnHost": "assets.padletcdn.com",
+      "sessionRegion": "us",
+      "token": {
+        "oauthToken": "agLIZal_e18eed140da2129fa5456694693981e8e47a1b4503a18e70c57a3d4ad19d25a9"
+      }
+    },
+    "magicWallType": null,
+    "firstViewAfterInviteAccepted": false,
+    "paramPostModerationActionResult": null,
+    "paramCommentModerationActionResult": null
+  },
+  "wishes_response": {
+    "data": [
+      {
+        "id": 3184815531,
+        "type": "wish",
+        "attributes": {
+          "id": 3184815531,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": "green",
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866252,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_lkDVaKMXx1dpZPp9",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2024-10-31T05:53:36.098Z",
+          "headline": "高山滑雪範例",
+          "subject": "高山滑雪範例",
+          "body": "",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/lkDVaKMXx1dpZPp9",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_J7z0qjK6XjYkvmWQ",
+          "created_at": "2024-10-24T02:16:25.435Z",
+          "content_updated_at": "2024-10-31T05:49:19.060Z",
+          "scheduled_at": null,
+          "published_at": "2024-10-31T05:49:19.060Z",
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": 205272448,
+          "custom_properties": null,
+          "wish_content": null,
+          "attachment": "https://s3.ilc.edu.tw/projects/6638127378",
+          "attachment_link": {
+            "canonical_url": "https://s3.ilc.edu.tw/projects/6638127378",
+            "display_url": "https://s3.ilc.edu.tw/projects/6638127378",
+            "provider_name": "ilc.edu.tw",
+            "provider_url": "https://s3.ilc.edu.tw",
+            "provider_display_name": "s3.ilc.edu.tw",
+            "content_type": "text/html",
+            "extension": "",
+            "content_category": "page",
+            "content_subcategory": "html",
+            "readable_text": "",
+            "entities": [],
+            "keywords": [
+              "general_not_nsfw_not_suggestive",
+              "no_female_underwear",
+              "no_male_underwear",
+              "no_sex_toy",
+              "no_female_nudity",
+              "no_male_nudity",
+              "no_female_swimwear",
+              "no_male_shirtless",
+              "text",
+              "animated",
+              "no_gun",
+              "no_knife",
+              "no_blood",
+              "no_fight",
+              "no_pills",
+              "no_smoking",
+              "no_injectables",
+              "no_nazi",
+              "no_kkk",
+              "no_middle_finger",
+              "no_terrorist",
+              "no_overlay_text",
+              "no_sexual_activity",
+              "no_marijuana",
+              "no_hanging_no_noose",
+              "no_realistic_nsfw",
+              "no_corpse",
+              "no_self_harm",
+              "no_drawing",
+              "no_emaciated_body",
+              "no_child_present",
+              "no_sexual_intent",
+              "no_animal_genitalia",
+              "no_gambling",
+              "no_undressed",
+              "no_confederate",
+              "no_alcohol",
+              "no_bra",
+              "no_sports_bra",
+              "no_panties",
+              "no_cleavage",
+              "no_sportswear_bottoms",
+              "no_negligee",
+              "no_miniskirt",
+              "no_bodysuit",
+              "no_religious_icon",
+              "no_qr_code",
+              "no_animal_abuse",
+              "no_bulge"
+            ],
+            "authors": [],
+            "embed_width": null,
+            "embed_height": null,
+            "title": "6638127378",
+            "description": null,
+            "language": "en",
+            "published_at": null,
+            "status_code": 200,
+            "size": null,
+            "is_securable": true,
+            "is_safe": true,
+            "is_nsfw": false,
+            "is_illegal": null,
+            "is_xframable": false,
+            "created_at": "2024-09-27T13:08:25.465Z",
+            "updated_at": "2024-09-27T13:08:25.528Z",
+            "amp_url": null,
+            "version": 28,
+            "id": "https://s3.ilc.edu.tw/projects/6638127378",
+            "url": "https://s3.ilc.edu.tw/projects/6638127378",
+            "provider_image": null,
+            "preview_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/199caff80d55990c1239db7c9eca7e0689c66837/bhwebsnap-42982589c023694b864859021ff5c4915cfa7c9e-h-4dad0bc3024d0f120885ff34507eeb9c.png",
+              "colors": [
+                {
+                  "color": [
+                    250,
+                    250,
+                    250
+                  ],
+                  "weight": 0.87
+                }
+              ],
+              "tone_value": 250,
+              "tone_name": "light",
+              "dominant_color": [
+                250,
+                250,
+                250
+              ],
+              "entropy": "0.5",
+              "width": 1280,
+              "height": 1024,
+              "is_animated": false,
+              "luminance_value": 250,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 3,
+              "props": {}
+            },
+            "embed_code": "",
+            "metadata": null
+          },
+          "moderation_violations": null,
+          "attachments": []
+        }
+      },
+      {
+        "id": 3184815536,
+        "type": "wish",
+        "attributes": {
+          "id": 3184815536,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": null,
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866252,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_MbejW1l8d7BoZNkG",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2024-10-31T05:49:37.809Z",
+          "headline": "Scratch角色截圖",
+          "subject": "Scratch角色截圖",
+          "body": "<p><mark>帖子右上方三個點點：按『下載附件』。</mark></p>",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/MbejW1l8d7BoZNkG",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_J7z0qjK6XjYkvmWQ",
+          "created_at": "2024-10-24T02:16:25.435Z",
+          "content_updated_at": "2024-10-31T05:49:24.683Z",
+          "scheduled_at": null,
+          "published_at": "2024-10-31T05:49:24.683Z",
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": -96551168,
+          "custom_properties": null,
+          "wish_content": {
+            "id": 715136005,
+            "subject": null,
+            "body": null,
+            "is_processed": false,
+            "version": null,
+            "attachment_props": {
+              "url": "https://u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw==",
+              "signed_url": "https://u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw=="
+            }
+          },
+          "attachment": "https://u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw==",
+          "attachment_link": {
+            "canonical_url": "https://padlet-uploads.storage.googleapis.com/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf",
+            "display_url": "https://padlet-uploads.storage.googleapis.com/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf",
+            "provider_name": "Padlet Drive",
+            "provider_url": "https://padlet.com",
+            "provider_display_name": "padlet.com",
+            "content_type": "application/pdf",
+            "extension": "pdf",
+            "content_category": "document",
+            "content_subcategory": "pdf",
+            "readable_text": "",
+            "entities": [],
+            "keywords": [],
+            "authors": [],
+            "embed_width": 1024,
+            "embed_height": 768,
+            "title": "______.pdf",
+            "description": null,
+            "language": "en",
+            "published_at": null,
+            "status_code": 200,
+            "size": 386424,
+            "is_securable": true,
+            "is_safe": true,
+            "is_nsfw": false,
+            "is_illegal": null,
+            "is_xframable": true,
+            "created_at": "2025-10-30T13:30:51.691Z",
+            "updated_at": "2025-10-30T13:30:51.691Z",
+            "amp_url": null,
+            "version": 30,
+            "id": "https://u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw==",
+            "url": "https://u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw==",
+            "provider_image": {
+              "url": "https://storage.googleapis.com/padlet-assets/image/favicon.ico",
+              "colors": [
+                {
+                  "color": [
+                    246,
+                    251,
+                    251
+                  ],
+                  "weight": 0.6911621094
+                },
+                {
+                  "color": [
+                    218,
+                    137,
+                    137
+                  ],
+                  "weight": 0.099609375
+                },
+                {
+                  "color": [
+                    155,
+                    62,
+                    62
+                  ],
+                  "weight": 0.0952148438
+                },
+                {
+                  "color": [
+                    84,
+                    93,
+                    93
+                  ],
+                  "weight": 0.0798339844
+                },
+                {
+                  "color": [
+                    117,
+                    77,
+                    77
+                  ],
+                  "weight": 0.0202636719
+                }
+              ],
+              "tone_value": 209,
+              "tone_name": "light",
+              "dominant_color": [
+                246,
+                251,
+                251
+              ],
+              "entropy": "2.10253771452",
+              "width": 64,
+              "height": 64,
+              "is_animated": false,
+              "luminance_value": 249,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 2,
+              "props": {}
+            },
+            "preview_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/45819fed85d90f8a2f32b12c5d1f53f77fd7f33a/f5648f2c42212edc1916b2cd737da177-h-233dfafc8ad9af9505a07ca5bb56c1f1.png",
+              "colors": [
+                {
+                  "color": [
+                    249,
+                    249,
+                    249
+                  ],
+                  "weight": 0.56
+                }
+              ],
+              "tone_value": 249,
+              "tone_name": "light",
+              "dominant_color": [
+                249,
+                249,
+                249
+              ],
+              "entropy": "0.5",
+              "width": 1920,
+              "height": 1152,
+              "is_animated": false,
+              "luminance_value": 248,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 2,
+              "props": {}
+            },
+            "embed_code": "<iframe src=\"https://elvis.padletcdn.com/1/fetch/c_a-e_30-f_a/u1.padletusercontent.com/uploads/padlet-uploads/425885633/ba7b6dc3d7f5047ac8df75a9e6c690ac/______.pdf?expiry_token=5WaHZRdGG3LkUVQGy3SZ-zdRtq89aJeottSBaF_Hii8EGDVBG-vnLc5ZfL_2GiKosWMOCkHArMcc8LorETHcZ9R3dpNqpUEm3UyROaunJ9Yx5-RwihFbu-dVHl_2gGkBBpKhDB1aI9qEEPkQ-_ZX_kIedBRJMkI6X8KNt0D2rgqMpfPJjA4C50n-ipYtclQbEkiW1-unfuGfWW4KjMw_Sw==\" frameborder=\"0\" allowfullscreen allowtransparency></iframe>",
+            "metadata": null
+          },
+          "moderation_violations": null,
+          "attachments": []
+        }
+      },
+      {
+        "id": 3184815532,
+        "type": "wish",
+        "attributes": {
+          "id": 3184815532,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": "green",
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866253,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_PVKBQOyxb1XNWj5x",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2024-10-31T05:48:49.685Z",
+          "headline": "2-3-1.透過AI提問：Gemini（Google.AI)",
+          "subject": "2-3-1.透過AI提問：Gemini（Google.AI)",
+          "body": "<p><strong>提問策略</strong>（<mark>AI-PK</mark>）</p>",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/PVKBQOyxb1XNWj5x",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_xPdL4gezXB6kqpwK",
+          "created_at": "2024-10-24T02:16:25.435Z",
+          "content_updated_at": "2024-10-31T05:48:49.685Z",
+          "scheduled_at": null,
+          "published_at": "2024-10-31T05:48:49.685Z",
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": -214526976,
+          "custom_properties": null,
+          "wish_content": null,
+          "attachment": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221SlkZ156oh11xXmNV72ec7gShVhD8LDC5%22%5D,%22action%22:%22open%22,%22userId%22:%22111643372728117096018%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing",
+          "attachment_link": {
+            "canonical_url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221SlkZ156oh11xXmNV72ec7gShVhD8LDC5%22%5D,%22action%22:%22open%22,%22userId%22:%22111643372728117096018%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing",
+            "display_url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221SlkZ156oh11xXmNV72ec7gShVhD8LDC5%22%5D,%22action%22:%22open%22,%22userId%22:%22111643372728117096018%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing",
+            "provider_name": "google.com",
+            "provider_url": "https://aistudio.google.com",
+            "provider_display_name": "aistudio.google.com",
+            "content_type": "text/html",
+            "extension": "",
+            "content_category": "page",
+            "content_subcategory": "html",
+            "readable_text": "",
+            "entities": [],
+            "keywords": [
+              "general_not_nsfw_not_suggestive",
+              "no_female_underwear",
+              "no_male_underwear",
+              "no_sex_toy",
+              "no_female_nudity",
+              "no_male_nudity",
+              "no_female_swimwear",
+              "no_male_shirtless",
+              "text",
+              "animated",
+              "no_gun",
+              "no_knife",
+              "no_blood",
+              "no_fight",
+              "no_pills",
+              "no_smoking",
+              "no_injectables",
+              "no_nazi",
+              "no_kkk",
+              "no_middle_finger",
+              "no_terrorist",
+              "no_overlay_text",
+              "no_sexual_activity",
+              "no_marijuana",
+              "no_hanging_no_noose",
+              "no_realistic_nsfw",
+              "no_corpse",
+              "no_self_harm",
+              "no_drawing",
+              "no_emaciated_body",
+              "no_child_present",
+              "no_sexual_intent",
+              "no_animal_genitalia",
+              "no_gambling",
+              "no_undressed",
+              "no_confederate",
+              "no_alcohol",
+              "no_bra",
+              "no_sports_bra",
+              "no_panties",
+              "no_cleavage",
+              "no_sportswear_bottoms",
+              "no_negligee",
+              "no_miniskirt",
+              "no_bodysuit",
+              "no_religious_icon",
+              "no_qr_code",
+              "no_animal_abuse",
+              "no_bulge"
+            ],
+            "authors": [],
+            "embed_width": null,
+            "embed_height": null,
+            "title": "Sign in - Google Accounts",
+            "description": "Not your computer? Use Private Browsing windows to sign in. Learn more about using Guest mode",
+            "language": "en",
+            "published_at": null,
+            "status_code": 200,
+            "size": null,
+            "is_securable": true,
+            "is_safe": true,
+            "is_nsfw": false,
+            "is_illegal": null,
+            "is_xframable": false,
+            "created_at": "2024-09-27T13:10:11.963Z",
+            "updated_at": "2024-09-27T13:10:12.032Z",
+            "amp_url": null,
+            "version": 28,
+            "id": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221SlkZ156oh11xXmNV72ec7gShVhD8LDC5%22%5D,%22action%22:%22open%22,%22userId%22:%22111643372728117096018%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing",
+            "url": "https://aistudio.google.com/app/prompts?state=%7B%22ids%22:%5B%221SlkZ156oh11xXmNV72ec7gShVhD8LDC5%22%5D,%22action%22:%22open%22,%22userId%22:%22111643372728117096018%22,%22resourceKeys%22:%7B%7D%7D&usp=sharing",
+            "provider_image": null,
+            "preview_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/2edfc0f27f39110473b19960615399d4a2fb4302/bhwebsnap-4b1bfef766b1f8e55577d5fcd4aaf055e39e8386-h-a6a2c4ed9058190cd52f0af75c90b06f.png",
+              "colors": [
+                {
+                  "color": [
+                    254,
+                    254,
+                    254
+                  ],
+                  "weight": 0.83
+                }
+              ],
+              "tone_value": 254,
+              "tone_name": "light",
+              "dominant_color": [
+                254,
+                254,
+                254
+              ],
+              "entropy": "0.5",
+              "width": 1280,
+              "height": 1024,
+              "is_animated": false,
+              "luminance_value": 253,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 3,
+              "props": {}
+            },
+            "embed_code": "",
+            "metadata": null
+          },
+          "moderation_violations": null,
+          "attachments": []
+        }
+      },
+      {
+        "id": 3184815534,
+        "type": "wish",
+        "attributes": {
+          "id": 3184815534,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": "green",
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866255,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_J24jalgp5MVNW0A1",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2024-10-31T05:49:00.177Z",
+          "headline": "2-3-2.利用Napkin設計圖文並茂的學習單",
+          "subject": "2-3-2.利用Napkin設計圖文並茂的學習單",
+          "body": "<p><strong>文轉圖</strong>（<mark>AI-CK</mark>）</p><p><br></p><p><a rel=\"noopener noreferrer nofollow\" href=\"https://www.napkin.ai/\">Napkin.ai註冊</a></p>",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/J24jalgp5MVNW0A1",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_K8wMqGOQem7NqZJO",
+          "created_at": "2024-10-24T02:16:25.435Z",
+          "content_updated_at": "2024-10-31T05:49:00.176Z",
+          "scheduled_at": null,
+          "published_at": "2024-10-31T05:49:00.176Z",
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": -225265664,
+          "custom_properties": null,
+          "wish_content": null,
+          "attachment": "https://app.napkin.ai/page/CgoiCHByb2Qtb25lEiwKBFBhZ2UaJDhhOWQ0NDI1LWZhZmMtNDU4Mi1hOTRkLTcyMDc4ZWQ0YjZiZA?s=1",
+          "attachment_link": {
+            "canonical_url": "https://app.napkin.ai/page/CgoiCHByb2Qtb25lEiwKBFBhZ2UaJDhhOWQ0NDI1LWZhZmMtNDU4Mi1hOTRkLTcyMDc4ZWQ0YjZiZA?s=1",
+            "display_url": "https://app.napkin.ai/page/CgoiCHByb2Qtb25lEiwKBFBhZ2UaJDhhOWQ0NDI1LWZhZmMtNDU4Mi1hOTRkLTcyMDc4ZWQ0YjZiZA?s=1",
+            "provider_name": "napkin.ai",
+            "provider_url": "https://app.napkin.ai",
+            "provider_display_name": "app.napkin.ai",
+            "content_type": "text/html",
+            "extension": "",
+            "content_category": "page",
+            "content_subcategory": "html",
+            "readable_text": "",
+            "entities": [],
+            "keywords": [],
+            "authors": [],
+            "embed_width": null,
+            "embed_height": null,
+            "title": "App - Napkin AI",
+            "description": "Join Napkin.ai and start creating visuals for your ideas today. Napkin turns text content into engaging visuals for presentations, social media, docs and more.",
+            "language": "en",
+            "published_at": null,
+            "status_code": 200,
+            "size": null,
+            "is_securable": true,
+            "is_safe": true,
+            "is_nsfw": false,
+            "is_illegal": null,
+            "is_xframable": false,
+            "created_at": "2024-09-27T12:28:49.666Z",
+            "updated_at": "2024-09-27T12:28:49.666Z",
+            "amp_url": null,
+            "version": 28,
+            "id": "https://app.napkin.ai/page/CgoiCHByb2Qtb25lEiwKBFBhZ2UaJDhhOWQ0NDI1LWZhZmMtNDU4Mi1hOTRkLTcyMDc4ZWQ0YjZiZA?s=1",
+            "url": "https://app.napkin.ai/page/CgoiCHByb2Qtb25lEiwKBFBhZ2UaJDhhOWQ0NDI1LWZhZmMtNDU4Mi1hOTRkLTcyMDc4ZWQ0YjZiZA?s=1",
+            "provider_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/d0f88c834421a011d666635ff725740f6c7874b9/56f85dc0857e3f95fb9ca81c0d16bf9e-h-618a5dc46867a5954018c5abdb3dfe94.png",
+              "colors": [
+                {
+                  "color": [
+                    44,
+                    44,
+                    44
+                  ],
+                  "weight": 0.46
+                }
+              ],
+              "tone_value": 44,
+              "tone_name": "dark",
+              "dominant_color": [
+                44,
+                44,
+                44
+              ],
+              "entropy": "0.5",
+              "width": 1024,
+              "height": 1024,
+              "is_animated": false,
+              "luminance_value": 43,
+              "luminance_name": "dark",
+              "recommended_text_color": "white",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 2,
+              "props": {}
+            },
+            "preview_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/10430404419e98ae1523d0037bb536a11c93e4df/bhwebsnap-0bd19933c46bcd5374306844250c906a6e4e8c37-h-7ca929f802bc6e197b07521084cd786a.png",
+              "colors": [
+                {
+                  "color": [
+                    247,
+                    247,
+                    247
+                  ],
+                  "weight": 1
+                }
+              ],
+              "tone_value": 247,
+              "tone_name": "light",
+              "dominant_color": [
+                247,
+                247,
+                247
+              ],
+              "entropy": "0.5",
+              "width": 1280,
+              "height": 1024,
+              "is_animated": false,
+              "luminance_value": 247,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 3,
+              "props": {}
+            },
+            "embed_code": "",
+            "metadata": null
+          },
+          "moderation_violations": null,
+          "attachments": []
+        }
+      },
+      {
+        "id": 3195738038,
+        "type": "wish",
+        "attributes": {
+          "id": 3195738038,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": null,
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866252,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_kxodWGeLRpojQgP7",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2024-10-31T05:53:26.924Z",
+          "headline": "組別",
+          "subject": "組別",
+          "body": "<p>第一組</p><p>王德麟 臺南市 大橋國中 </p><p>謝連陽 臺南市 大橋國中 </p><p>馮志國 嘉義市 嘉義市北興國中 </p><p>黃聰銘 南投縣 旭光高中 </p><p>第二組</p><p>楊力鈞 臺南市 延平國中 </p><p>羅彥文 屏東縣 東新國中 </p><p>黃家成 屏東縣 東新國中 </p><p>黃聰銘 南投縣 南投縣立旭光高中 </p><p>第三組</p><p>楊心淵 嘉義市 北興國中 </p><p>楊敦州 臺南市 台南市立土城高中 </p><p>高沛文 臺東縣 臺東縣立大武國民中學 </p><p>張嘉均 臺南市 臺南市立大橋國民中學 </p><p>第四組</p><p>陳乃禎 高雄市 五福國小 </p><p>陳秀梅 臺南市 台南市樹林國小 </p><p>王怡方 臺南市 海東國小 </p><p>洪維謙 高雄市 國教輔導團 </p><p>第五組</p><p>黃信穎 臺南市 新化區那拔國小 </p><p>賴立諴 嘉義市 僑平國小 </p><p>劉禕翎 嘉義市 僑平國民小學 </p><p>康書誠 臺中市 臺中市北勢國小 </p><p>第六組</p><p>蕭鈞彥 臺南市玉井區玉井國民小學 </p><p>黃介民 臺南市白河區仙草實驗小學 </p><p>張學望 臺南市善化區大成國民小學 </p><p>黃信穎 臺南市新化區那拔國民小學</p>",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/kxodWGeLRpojQgP7",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_J7z0qjK6XjYkvmWQ",
+          "created_at": "2024-10-31T05:45:20.179Z",
+          "content_updated_at": "2024-10-31T05:45:20.179Z",
+          "scheduled_at": null,
+          "published_at": null,
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": -371141632,
+          "custom_properties": null,
+          "wish_content": null,
+          "attachment": "",
+          "attachment_link": null,
+          "moderation_violations": null,
+          "attachments": []
+        }
+      },
+      {
+        "id": 3184815535,
+        "type": "wish",
+        "attributes": {
+          "id": 3184815535,
+          "wall_id": 218905438,
+          "row_id": null,
+          "col_id": null,
+          "author_id": 425885633,
+          "color": "red",
+          "location_name": null,
+          "width": 256,
+          "wall_section_id": 259866646,
+          "rank": null,
+          "label": null,
+          "attachment_caption": null,
+          "hashid": "post_mDRxWBPxzMLVQjb1",
+          "location_point": {},
+          "published": true,
+          "visibility": "everyone",
+          "row_span": 1,
+          "col_span": 1,
+          "is_content_hidden": false,
+          "updated_at": "2025-03-16T07:22:51.961Z",
+          "headline": "2-3-3.設計Scrath提問教學機器人，協助備課。",
+          "subject": "2-3-3.設計Scrath提問教學機器人，協助備課。",
+          "body": "",
+          "permalink": "https://padlet.com/kanner/gai-scratch-bdwnafv27k1iwnn5/wish/mDRxWBPxzMLVQjb1",
+          "author_hashid": "user_0ZvVJlMkKaWeDXmO",
+          "wall_hashid": "board_oV96vR2V07BNvdQm",
+          "wall_section_hashid": "sec_3jXMqpleDVVaqAzx",
+          "created_at": "2024-10-24T02:16:25.435Z",
+          "content_updated_at": "2024-10-31T05:49:09.413Z",
+          "scheduled_at": null,
+          "published_at": "2024-10-31T05:49:09.413Z",
+          "pinned_at": null,
+          "top": null,
+          "left": null,
+          "position": {
+            "left": null,
+            "top": null
+          },
+          "sort_index": -12038401035264,
+          "custom_properties": null,
+          "wish_content": null,
+          "attachment": "https://poe.com/MeowAI-Scratch",
+          "attachment_link": {
+            "canonical_url": "https://poe.com/MeowAI-Scratch",
+            "display_url": "https://poe.com/MeowAI-Scratch",
+            "provider_name": "poe.com",
+            "provider_url": "https://poe.com",
+            "provider_display_name": "poe.com",
+            "content_type": "text/html",
+            "extension": "",
+            "content_category": "page",
+            "content_subcategory": "html",
+            "readable_text": "",
+            "entities": [],
+            "keywords": [],
+            "authors": [],
+            "embed_width": null,
+            "embed_height": null,
+            "title": "Just a moment...",
+            "description": "poe.com needs to review the security of your connection before proceeding.",
+            "language": "en",
+            "published_at": null,
+            "status_code": 200,
+            "size": null,
+            "is_securable": true,
+            "is_safe": true,
+            "is_nsfw": false,
+            "is_illegal": null,
+            "is_xframable": false,
+            "created_at": "2024-09-27T13:39:20.904Z",
+            "updated_at": "2024-09-27T13:39:20.904Z",
+            "amp_url": null,
+            "version": 28,
+            "id": "https://poe.com/MeowAI-Scratch",
+            "url": "https://poe.com/MeowAI-Scratch",
+            "provider_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/efabf21216a2349c17af34424c7a5ca257ae3d34/b6c2b5dd0790d2c7655b6deb6b4f2238-h-866777acb1538aeea92fae17819eacce.png",
+              "colors": [
+                {
+                  "color": [
+                    1,
+                    1,
+                    1
+                  ],
+                  "weight": 0.66
+                }
+              ],
+              "tone_value": 1,
+              "tone_name": "dark",
+              "dominant_color": [
+                1,
+                1,
+                1
+              ],
+              "entropy": "0.5",
+              "width": 128,
+              "height": 128,
+              "is_animated": false,
+              "luminance_value": 0,
+              "luminance_name": "dark",
+              "recommended_text_color": "white",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 1,
+              "props": {}
+            },
+            "preview_image": {
+              "url": "https://padlet-artifacts.storage.googleapis.com/cd001c40838a1d65c5db5a6aa578a08749a5623f/bhwebsnap-079ec43cbf342278e4337047f7514c243b82b06d-h-01655363af30b69d3280bd5c2979b238.png",
+              "colors": [
+                {
+                  "color": [
+                    252,
+                    252,
+                    252
+                  ],
+                  "weight": 0.92
+                }
+              ],
+              "tone_value": 252,
+              "tone_name": "light",
+              "dominant_color": [
+                252,
+                252,
+                252
+              ],
+              "entropy": "0.5",
+              "width": 1280,
+              "height": 1024,
+              "is_animated": false,
+              "luminance_value": 252,
+              "luminance_name": "light",
+              "recommended_text_color": "black",
+              "has_alpha": false,
+              "is_transparent": false,
+              "version": 3,
+              "props": {}
+            },
+            "embed_code": "",
+            "metadata": null
+          },
+          "moderation_violations": null,
+          "attachments": []
+        }
+      }
+    ],
+    "meta": {
+      "is_first_page": true,
+      "next": null,
+      "pagination_order": "sort_index"
+    }
+  },
+  "sections_response": {
+    "data": [
+      {
+        "id": "259866252",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866252,
+          "hashid": "sec_J7z0qjK6XjYkvmWQ",
+          "title": "1.教學範例",
+          "sort_index": 0,
+          "updated_at": "2024-10-31T05:50:33.971Z",
+          "created_at": "2024-10-31T05:45:20.495Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866253",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866253,
+          "hashid": "sec_xPdL4gezXB6kqpwK",
+          "title": "2.AI共備（Gemini)",
+          "sort_index": 2048,
+          "updated_at": "2024-10-31T05:50:39.173Z",
+          "created_at": "2024-10-31T05:45:20.585Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866255",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866255,
+          "hashid": "sec_K8wMqGOQem7NqZJO",
+          "title": "3.AI文生圖(Napkin)",
+          "sort_index": 4096,
+          "updated_at": "2024-10-31T05:50:44.534Z",
+          "created_at": "2024-10-31T05:45:20.620Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866646",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866646,
+          "hashid": "sec_3jXMqpleDVVaqAzx",
+          "title": "4.Scratch備課機器人",
+          "sort_index": 4608,
+          "updated_at": "2024-10-31T05:50:52.774Z",
+          "created_at": "2024-10-31T05:48:05.371Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866254",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866254,
+          "hashid": "sec_DKrG4njE7RnY41y3",
+          "title": "（POE結果）》》》",
+          "sort_index": 5120,
+          "updated_at": "2024-10-31T05:45:20.610Z",
+          "created_at": "2024-10-31T05:45:20.610Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866245",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866245,
+          "hashid": "sec_5Wkoqm3YXGg348pM",
+          "title": "第一組成果",
+          "sort_index": 6144,
+          "updated_at": "2024-10-31T05:45:20.409Z",
+          "created_at": "2024-10-31T05:45:20.409Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866246",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866246,
+          "hashid": "sec_3jXMqpleDVRQqAzx",
+          "title": "第二組成果",
+          "sort_index": 8192,
+          "updated_at": "2024-10-31T05:45:20.421Z",
+          "created_at": "2024-10-31T05:45:20.421Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866251",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866251,
+          "hashid": "sec_jzJX4EOLG07wqbnO",
+          "title": "第三組成果",
+          "sort_index": 10240,
+          "updated_at": "2024-10-31T05:45:20.479Z",
+          "created_at": "2024-10-31T05:45:20.479Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866250",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866250,
+          "hashid": "sec_mVbpvYp76XxaqRkn",
+          "title": "第四組成果",
+          "sort_index": 12288,
+          "updated_at": "2024-10-31T05:45:20.465Z",
+          "created_at": "2024-10-31T05:45:20.465Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866249",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866249,
+          "hashid": "sec_65XOvBOojd7V4GBQ",
+          "title": "第五組成果",
+          "sort_index": 14336,
+          "updated_at": "2024-10-31T05:45:20.453Z",
+          "created_at": "2024-10-31T05:45:20.453Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866247",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866247,
+          "hashid": "sec_d6AO26lmeRabvojL",
+          "title": "第六組成果",
+          "sort_index": 16384,
+          "updated_at": "2024-10-31T05:45:20.433Z",
+          "created_at": "2024-10-31T05:45:20.433Z",
+          "color": null
+        }
+      },
+      {
+        "id": "259866248",
+        "type": "wall_section",
+        "attributes": {
+          "id": 259866248,
+          "hashid": "sec_nRxeqrnGzLV1q56P",
+          "title": "其他",
+          "sort_index": 18432,
+          "updated_at": "2024-10-31T05:45:20.443Z",
+          "created_at": "2024-10-31T05:45:20.443Z",
+          "color": null
+        }
+      }
+    ]
+  }
+}
