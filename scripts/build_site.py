@@ -677,7 +677,167 @@ a { color: inherit; text-decoration: none; }
   .board-canvas { padding: 14px 12px 40px; }
   .section-col { flex: 0 0 86vw; }
 }
+
+/* Access Gate */
+body.gate-locked > *:not(#access-gate) {
+  display: none !important;
+}
+.access-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #312e81 100%);
+}
+.access-gate.unlocked {
+  display: none !important;
+}
+.gate-card {
+  width: 100%;
+  max-width: 420px;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  border-radius: 20px;
+  padding: 32px 28px;
+  color: #f8fafc;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+.gate-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: rgba(59, 130, 246, 0.28);
+  border: 1px solid rgba(147, 197, 253, 0.4);
+  font-size: 0.78rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+.gate-card h2 {
+  margin: 0 0 8px;
+  font-size: 1.4rem;
+  font-weight: 800;
+}
+.gate-card p {
+  margin: 0 0 22px;
+  font-size: 0.9rem;
+  color: #cbd5e1;
+}
+.gate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.gate-input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(15, 23, 42, 0.45);
+  color: #fff;
+  font-size: 1rem;
+  text-align: center;
+  letter-spacing: 0.12em;
+  outline: none;
+}
+.gate-input::placeholder {
+  color: #94a3b8;
+  letter-spacing: normal;
+}
+.gate-input:focus {
+  border-color: #60a5fa;
+  background: rgba(15, 23, 42, 0.65);
+}
+.gate-btn {
+  padding: 12px 16px;
+  border-radius: 12px;
+  border: none;
+  background: #3b82f6;
+  color: #fff;
+  font-size: 0.96rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+.gate-btn:hover { background: #2563eb; }
+.gate-error {
+  min-height: 20px;
+  margin-top: 8px;
+  font-size: 0.84rem;
+  color: #fca5a5;
+}
 """
+
+GATE_JS = """\
+(function () {
+  const SALT = 'tc-padlet-gate-3d2b9029fd428c85';
+  const EXPECTED_HASH = 'b5f034573b441f6c3cd8076f0d8573f8537f4f86c7a0e5167d511527fca7bb4e';
+  const STORAGE_KEY = 'tc_padlet_auth_token';
+
+  const gate = document.getElementById('access-gate');
+  const form = document.getElementById('gate-form');
+  const input = document.getElementById('gate-input');
+  const errEl = document.getElementById('gate-error');
+
+  function unlock() {
+    document.body.classList.remove('gate-locked');
+    if (gate) gate.classList.add('unlocked');
+  }
+
+  try {
+    if (sessionStorage.getItem(STORAGE_KEY) === EXPECTED_HASH) {
+      unlock();
+      return;
+    }
+  } catch (e) {}
+
+  async function sha256Hex(text) {
+    const data = new TextEncoder().encode(text);
+    const buf = await window.crypto.subtle.digest('SHA-256', data);
+    return Array.from(new Uint8Array(buf))
+      .map(b => b.toString(16).padStart(2, '0'))
+      .join('');
+  }
+
+  if (form) {
+    form.addEventListener('submit', async function (e) {
+      e.preventDefault();
+      if (!window.crypto || !window.crypto.subtle) {
+        if (errEl) errEl.textContent = '請使用 HTTPS 或本機伺服器環境進行通行驗證。';
+        return;
+      }
+      const val = (input ? input.value : '').trim();
+      const digest = await sha256Hex(SALT + ':' + val);
+      if (digest === EXPECTED_HASH) {
+        try { sessionStorage.setItem(STORAGE_KEY, EXPECTED_HASH); } catch (err) {}
+        unlock();
+      } else {
+        if (errEl) errEl.textContent = '存取金鑰驗證失敗，請重新確認後再試。';
+        if (input) { input.value = ''; input.focus(); }
+      }
+    });
+  }
+})();
+"""
+
+GATE_HTML = """\
+  <div id="access-gate" class="access-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <span class="gate-badge">🔒 內部資源門禁保護</span>
+      <h2 id="gate-title">通行驗證</h2>
+      <p>本網站為科技央團研習典藏資源，請輸入存取金鑰以瀏覽完整內容。</p>
+      <form id="gate-form" class="gate-form">
+        <input id="gate-input" class="gate-input" type="password" placeholder="請輸入通行金鑰" autocomplete="off" required autofocus>
+        <button class="gate-btn" type="submit">驗證並進入</button>
+      </form>
+      <div id="gate-error" class="gate-error" role="alert"></div>
+    </div>
+  </div>"""
 
 SITE_JS = """\
 (function () {
@@ -862,7 +1022,8 @@ def render_board_page(board: dict) -> str:
   <title>{title_esc} — 科技央團 Padlet 典藏</title>
   <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="gate-locked">
+{GATE_HTML}
   <header class="topbar">
     <div class="topbar-left">
       <a class="back-btn" href="../index.html">← 返回總覽</a>
@@ -892,6 +1053,7 @@ def render_board_page(board: dict) -> str:
     <div id="lightbox-caption" class="lightbox-caption"></div>
   </div>
 
+  <script src="../assets/gate.js"></script>
   <script src="../assets/site.js"></script>
 </body>
 </html>
@@ -944,7 +1106,8 @@ def render_index_page(boards: list[dict]) -> str:
   <title>1151205 科技央團 Padlet 網站典藏總覽</title>
   <link rel="stylesheet" href="assets/site.css">
 </head>
-<body>
+<body class="gate-locked">
+{GATE_HTML}
   <section class="hero">
     <h1>科技央團 Padlet 研習看板典藏</h1>
     <p>完整收錄 7 個科技央團研習與課程共備 Padlet 看板，包含欄位架構、貼文內容、AI 生成作品與教學連結，支援離線瀏覽與跨看板即時搜尋。</p>
@@ -969,6 +1132,7 @@ def render_index_page(boards: list[dict]) -> str:
     </section>
   </main>
 
+  <script src="assets/gate.js"></script>
   <script>
     (function () {{
       const INDEX = {search_json};
@@ -1029,6 +1193,9 @@ def main():
 
     with open("assets/site.js", "w", encoding="utf-8") as f:
         f.write(SITE_JS)
+
+    with open("assets/gate.js", "w", encoding="utf-8") as f:
+        f.write(GATE_JS)
 
     with open("index.html", "w", encoding="utf-8") as f:
         f.write(render_index_page(boards))

@@ -6,7 +6,19 @@
   <title>用智慧看見那些看不見的事-關係導圖（仁） — 科技央團 Padlet 典藏</title>
   <link rel="stylesheet" href="../assets/site.css">
 </head>
-<body>
+<body class="gate-locked">
+  <div id="access-gate" class="access-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <span class="gate-badge">🔒 內部資源門禁保護</span>
+      <h2 id="gate-title">通行驗證</h2>
+      <p>本網站為科技央團研習典藏資源，請輸入存取金鑰以瀏覽完整內容。</p>
+      <form id="gate-form" class="gate-form">
+        <input id="gate-input" class="gate-input" type="password" placeholder="請輸入通行金鑰" autocomplete="off" required autofocus>
+        <button class="gate-btn" type="submit">驗證並進入</button>
+      </form>
+      <div id="gate-error" class="gate-error" role="alert"></div>
+    </div>
+  </div>
   <header class="topbar">
     <div class="topbar-left">
       <a class="back-btn" href="../index.html">← 返回總覽</a>
@@ -61,6 +73,7 @@
     <div id="lightbox-caption" class="lightbox-caption"></div>
   </div>
 
+  <script src="../assets/gate.js"></script>
   <script src="../assets/site.js"></script>
 </body>
 </html>
